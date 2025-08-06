@@ -78,32 +78,10 @@ A webcam connected to your system.
 
 
 
-A directory named faces/ containing images of known individuals (e.g., pareexit.jpg).
-
-## **Setup:**
+A directory named faces/ containing images of known individuals (e.g., Hitarth.jpeg).
 
 
-
-
-
-**1. Clone the Repository:**
-
-git clone https://github.com/your-username/face-recognition-attendance.git
-cd face-recognition-attendance
-
-
-
-**2. Prepare the Faces Directory:**
-
-
-
-
-
-Create a faces/ directory in the project root.
-
-
-
-Place images of known individuals in the faces/ directory (e.g., pareexit.jpg).
+Place images of known individuals in the faces/ directory (e.g., Hitarth.jpeg).
 
 
 
@@ -111,31 +89,7 @@ Update the face_recognition.py script to load the correct image filenames and as
 
 
 
-**3. Run the Script:**
-
-python face_recognition.py
-
-
-
-**4. Operation:**
-
-
-
-
-
-The webcam feed will open, and recognized faces will be labeled with their name and "Present" status.
-
-
-
-Attendance is logged in a CSV file (e.g., 2025-05-04.csv) with columns for name and timestamp.
-
-
-
-Press q to stop the program and close the webcam feed.
-
 ## **Usage:**
-
-
 
 
 
@@ -148,7 +102,6 @@ Run the script using python face_recognition.py.
 
 
 The system will:
-
 
 
 
@@ -175,9 +128,7 @@ To exit, press q in the video window.
 
 
 
-
-
-The script currently loads two encodings for the same image (pareexit.jpg), which is redundant. Update the known_face_encoding and known_face_names lists to include unique individuals.
+The script currently loads two encodings for the same image (Hitarth.jpeg), which is redundant. Update the known_face_encoding and known_face_names lists to include unique individuals.
 
 
 
@@ -191,48 +142,5 @@ The CSV file is created with the current date and remains open until the program
 
 The video feed is resized to 25% of its original size for faster processing. Adjust the fx and fy parameters in cv2.resize if needed.
 
-## **Troubleshooting:**
-
-
-
-
-
-Webcam not working: Ensure the webcam is connected and accessible (try changing the cv2.VideoCapture(0) index if you have multiple cameras).
-
-
-
-Face recognition errors: Verify that the face_recognition library is installed correctly and that face images are valid.
-
-
 
 CSV file issues: Ensure write permissions in the project directory and check for file conflicts.
-
-## **Contributing:**
-
-Contributions are welcome! Please:
-
-
-
-
-
-1. Fork the repository.
-
-
-
-2. Create a new branch (git checkout -b feature-branch).
-
-
-
-3. Make your changes and commit (git commit -m "Add feature").
-
-
-
-4. Push to the branch (git push origin feature-branch).
-
-
-
-5. Open a pull request.
-
-## **License:**
-
-This project is licensed under the MIT License. See the LICENSE file for details.
